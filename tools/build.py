@@ -1,5 +1,5 @@
 import os, sys
-ROOT = sys.argv[1] if len(sys.argv) > 1 else '.'
+ROOT = sys.argv[1]
 NAV = [("Home","index.html"),("Services","services.html"),("Clipping","clipping.html"),("Blog","blog/index.html"),("Clip Studio","clip-studio/")]
 def page(path, title, desc, body, active, noindex=False):
     depth = path.count("/")
@@ -17,7 +17,6 @@ def page(path, title, desc, body, active, noindex=False):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{pre}assets/site.css">
-<link rel="icon" href="{pre}assets/img/favicon.png">
 </head>
 <body>
 <header><div class="wrap nav"><a class="logo" href="{pre}index.html">Boomer <span>Marketing</span></a><nav class="navlinks">{links}<a class="btn" href="{pre}services.html#contact">Get Started</a></nav></div></header>
@@ -64,7 +63,7 @@ f'''<section class="hero"><div class="wrap hero-grid"><div>
 <div class="eyebrow">How we work</div><h2>We practice on our own brand first</h2>
 <p class="lead">We run our own store for older adults, Own Pace Living. Every ad style, caption size and posting rhythm we sell gets tried there first, with our own money. When we share a number, it's a real one, and we'll tell you where it came from.</p>
 <ul class="checks"><li>Plain words and big, readable captions</li><li>Hooks that respect the viewer instead of shouting</li><li>Small test budgets and clear stop rules before anything scales</li></ul>
-</div><div class="phone"><img src="assets/img/clip-sample.png" alt="Example vertical clip with a hook title and word-by-word captions" width="540" height="960"></div></div></section>
+</div><div class="photo"><img src="assets/img/strategy-desk.jpg" alt="Brand strategy books, a marketing report and a laptop on a desk" width="1024" height="1024"></div></div></section>
 
 <section class="band"><div class="wrap" style="text-align:center">
 <h2>Get our 55+ marketing notes</h2><p class="lead" style="margin:0 auto">One short email when we publish something useful about reaching older customers. No spam.</p>
@@ -95,7 +94,7 @@ f'''<section class="hero"><div class="wrap hero-grid"><div>
 <h1>Your long videos, cut into clips people finish.</h1>
 <p class="lead">Send us a podcast, livestream or long video. We send back vertical clips for YouTube Shorts, Reels and TikTok, ready to post, with titles and captions written for you.</p>
 <div class="actions"><a class="btn" href="services.html#contact">Get clips made</a><a class="btn alt" href="{ART}">Why older viewers matter</a></div>
-</div><div class="phone"><img src="assets/img/clip-sample.png" alt="Example clip with a hook title at the top and yellow word-pop captions" width="540" height="960"></div></div></section>
+</div><div class="photo"><img src="assets/img/insights-desk.jpg" alt="Consumer insight reports, market trends and a laptop on a desk" width="1024" height="1024"></div></div></section>
 
 <section><div class="wrap"><div class="section-head"><h2>How it works</h2></div>
 <ol class="steps">
@@ -125,7 +124,7 @@ page("blog/index.html", "Insights | Boomer Marketing",
  "Sourced, practical notes on marketing to people 55 and older: ads, short-form video and content.",
 f'''<section class="hero" style="padding:64px 0"><div class="wrap" style="text-align:center"><div class="eyebrow">Insights</div><h1>Marketing to 55+, without the guesswork</h1><p class="lead" style="margin:0 auto">Practical notes on reaching older customers. Every number links to where it came from.</p></div></section>
 <section><div class="wrap">
-<a class="post-card" href="boomers-short-form-video.html"><img src="../assets/img/clip-sample.png" alt="" style="max-height:340px;width:100%;object-fit:cover;object-position:top"><div><div class="eyebrow">Short-form video · Ads</div><h2 style="font-size:34px">Boomers are watching short videos now. Most brands haven't noticed.</h2><p class="lead">Older adults stream video every week and hold most of the spending power. Here's what that means for your ads and your clips.</p><span class="more" style="font-weight:700">Read the article →</span></div></a>
+<a class="post-card" href="boomers-short-form-video.html"><img src="../assets/img/insights-desk.jpg" alt="" style="max-height:340px;width:100%;object-fit:cover"><div><div class="eyebrow">Short-form video · Ads</div><h2 style="font-size:34px">Boomers are watching short videos now. Most brands haven't noticed.</h2><p class="lead">Older adults stream video every week and hold most of the spending power. Here's what that means for your ads and your clips.</p><span class="more" style="font-weight:700">Read the article →</span></div></a>
 </div></section>''', "Blog")
 print("built")
 
