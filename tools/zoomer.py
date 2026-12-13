@@ -195,3 +195,46 @@ lart = f'''<section><article class="wrap article">
 page(ZLEGAL, "The Legal Checklist for Marketing to Gen Z | Zoomer Marketing",
  "Ad disclosures, fake reviews, kids' privacy, teen ad targeting and email rules: the checklist we use on every campaign aimed at younger buyers.", lart, "Blog", brand="zoomer")
 print("legal")
+
+page("zoomer/clipping.html", "Short-Form Clipping Service | Zoomer Marketing",
+ "We turn your long videos into ready-to-post vertical clips for TikTok, Reels and Shorts, with hooks, word-by-word captions, zooms and licensed music.",
+'''<section class="hero"><div class="wrap hero-grid"><div>
+<div class="eyebrow">Short-form clipping</div>
+<h1>Your long videos, cut into clips people finish.</h1>
+<p class="lead">Send us a podcast, livestream or long video. We send back vertical clips for TikTok, Reels and YouTube Shorts, ready to post, with titles and captions written so people can find them in search.</p>
+<div class="actions"><a class="btn" href="../services.html#contact">Get clips made</a><a class="btn alt" href="clip-studio/">Try Clip Studio free</a></div>
+</div><div class="photo"><img src="../assets/img/insights-desk.jpg" alt="Consumer insight reports, market trends and a laptop on a desk" width="1024" height="1024"></div></div></section>
+
+<section><div class="wrap"><div class="section-head"><h2>How it works</h2></div>
+<ol class="steps">
+<li><b>Send your video</b>Share a link or file you own the rights to. Tell us your audience and goals.</li>
+<li><b>We find the moments</b>We read the full transcript and pick the strongest 30 to 60 second takes: a hook up front, one clear idea, a finished thought.</li>
+<li><b>We edit</b>Vertical framing, word-by-word captions, a hook title, punch-in zooms and licensed background music that drops under your voice.</li>
+<li><b>You post</b>You get the MP4s plus a title, caption and hashtags for each one, and tagged links so you can see which clip drives sales.</li>
+</ol></div></section>
+
+<section class="cream"><div class="wrap split"><div>
+<h2>What you get</h2>
+<ul class="checks">
+<li>Ready-to-post 9:16 clips in MP4</li>
+<li>Word-by-word captions, since lots of people watch with the sound off</li>
+<li>A hook title on every clip, so the first two seconds do their job</li>
+<li>Licensed music only, so your posts don't get muted or claimed</li>
+<li>Search-ready titles, captions and hashtags for each clip</li>
+<li>An "ad" label on anything sponsored, said and shown</li>
+</ul></div><div>
+<h2>Why clips work for younger viewers</h2>
+<p class="lead">About half of 18 to 29 year olds open TikTok every day, and 86% of Gen Z search on TikTok weekly. One long video can become 10 clips, and each one is a new chance to be found.</p>
+<p><a class="btn" href="blog/young-adults-search-on-tiktok.html">Read: younger buyers search on TikTok</a></p>
+</div></div></section>
+
+<section><div class="wrap split"><div>
+<div class="eyebrow">Free tool</div><h2>Clip Studio</h2>
+<p class="lead">Want to try it yourself? Clip Studio runs in your browser: drop in a long video and it finds the best moments, adds captions and exports vertical clips. Nothing gets uploaded.</p>
+<p><a class="btn" href="clip-studio/">Open Clip Studio</a></p>
+</div><div>
+<h2>Or let us do it</h2>
+<p class="lead">Tell us about your channel and we'll suggest a first batch.</p>
+<p><a class="btn" href="../services.html#contact">Start with one video</a></p>
+</div></div></section>''', "Clipping", brand="zoomer")
+print("zoomer clipping")
