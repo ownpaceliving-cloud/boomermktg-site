@@ -1,14 +1,7 @@
 # "Make money with AI" build-in-public guide. Exec'd from build.py (uses page(), build_article style).
 # RULES for this page: every number is real and dated; no income promises; screenshots are of our own live pages.
-# Update the SCOREBOARD below whenever real numbers change (revenue, orders, spend), then rebuild.
 
 AI_DATE = "December 13, 2026"
-SCOREBOARD = [  # (big number, label, small note)
- ("5 days", "from blank page to two live businesses", "Dec 9 to Dec 13, 2026"),
- ("50+", "updates shipped to the two sites", "42 to Own Pace Living, 8 to this site"),
- ("$0", "spent on ads", "Free promotion only until sales can pay for ads"),
- ("$0", "in sales so far", "We'll update this the day it changes"),
-]
 AI_SRC = [
  ("ftc-ai", "FTC Announces Crackdown on Deceptive AI Claims and Schemes", "Federal Trade Commission, Sept. 2024", "https://www.ftc.gov/news-events/news/press-releases/2024/09/ftc-announces-crackdown-deceptive-ai-claims-schemes", "the scheme has defrauded consumers of at least $25 million."),
  ("ftc-ai2", "FTC Announces Crackdown on Deceptive AI Claims and Schemes", "Federal Trade Commission, Sept. 2024", "https://www.ftc.gov/news-events/news/press-releases/2024/09/ftc-announces-crackdown-deceptive-ai-claims-schemes", "AI-powered tools would help consumers quickly earn thousands of dollars a month in passive income"),
@@ -21,20 +14,15 @@ def _shot(f, alt, cap):
 def _signup(where):
     return f'''<div class="buildlog" id="{where}">
 <div class="eyebrow">The Friday build log</div>
-<h3>Watch the numbers change in real time.</h3>
+<h3>Follow the build, week by week.</h3>
 <p>One email a week: what we built, what it cost, and what sold, zeros included. Plus that week's best AI prompt, ready to paste. Free. Unsubscribe any time.</p>
 <form class="signup" data-list="build-log" style="margin:16px 0 0;max-width:none"><input type="email" name="email" placeholder="Your email address" aria-label="Email address" required><button class="btn" type="submit">Send me the build log</button></form><p class="form-msg"></p>
 </div>'''
 
 def ai_body(c):
-    stats = "".join(f'<div class="stat"><b>{b}</b><span>{s}</span><small>{n}</small></div>' for b,s,n in SCOREBOARD)
     return f'''<div class="quick"><b>Quick answer:</b> We're building two real businesses with AI tools, in public, and showing every step: an online gift shop for older adults and the marketing studio you're reading right now. Five days in, both are live, we've spent $0 on ads and we haven't made a sale yet. Below is exactly what we built, which free tools did it, and the copy-paste prompts we used, so you can start your own this week instead of watching from the sidelines.</div>
 
-<h2>The scoreboard (real, updated as it changes)</h2>
-<div class="stats ai-stats">{stats}</div>
-<p class="meta" style="margin-top:10px">Last updated {AI_DATE}. No made-up numbers. If something sells, this board changes first.</p>
-
-<h2>Why we're showing you the $0</h2>
+<h2>Why we're showing you the $0 part</h2>
 <p>Most "make money with AI" content shows you a screenshot of a big number and sells you a course. The FTC has been suing those sellers. One scheme promised "AI-powered tools" would help people "quickly earn thousands of dollars a month in passive income"{c("ftc-ai2")}. The FTC says it took at least $25 million from people{c("ftc-ai")}. Its consumer chief put it plainly: "Phony claims about likely earnings lure people looking for honest income into spending thousands"{c("ftc-earn")}.</p>
 <p>So we're doing the opposite. No course. No promises. Just a live build with the real numbers, starting from zero. If it works, you'll see it happen. If something flops, you'll see that too, and skip our mistake.</p>
 
