@@ -1,7 +1,7 @@
 import os, sys
 ROOT = sys.argv[1]
-NAV = [("Home","index.html"),("Services","services.html"),("Clipping","clipping.html"),("Blog","blog/index.html"),("Clip Studio","clip-studio/"),("Zoomer","zoomer/index.html")]
-ZNAV = [("Zoomer Home","zoomer/index.html"),("Playbooks","zoomer/index.html#playbooks"),("Analytics & Legal","zoomer/index.html#rules"),("Blog","zoomer/blog/index.html"),("Boomer Marketing","index.html")]
+NAV = [("Home","index.html"),("Services","services.html"),("Blog","blog/index.html"),("Zoomer","zoomer/index.html")]
+ZNAV = [("Zoomer Home","zoomer/index.html"),("Playbooks","zoomer/index.html#playbooks"),("Clipping","zoomer/clipping.html"),("Clip Studio","zoomer/clip-studio/"),("Blog","zoomer/blog/index.html"),("Boomer Marketing","index.html")]
 BRANDS = {
  "boomer": dict(nav=NAV, logo='Boomer <span>Marketing</span>', home="index.html", cta=("Get Started","services.html#contact"), cls="",
    foot='<strong>Boomer Marketing</strong><span>Marketing for the 55+ customer · <a href="{pre}blog/index.html">Insights</a> · <a href="{pre}zoomer/index.html">Zoomer Marketing (younger audiences)</a> · <a href="{pre}services.html#contact">Contact</a></span><span>© 2026 Boomer Marketing</span>'),
@@ -53,7 +53,7 @@ f'''<section class="hero"><div class="wrap hero-grid"><div>
 <section><div class="wrap"><div class="section-head"><div class="eyebrow">What we do</div><h2>Three ways we help</h2><p class="lead">Everything we make is written, cut and tested for viewers 55 and up. That's the whole point.</p></div>
 <div class="cards">
 <article class="card"><div class="icon">🎯</div><h3>55+ Ads</h3><p>Facebook, Instagram and YouTube ads with the pacing, type size and tone that older buyers respond to. We build them to turn clicks into buyers, not just cheap clicks.</p><a class="more" href="services.html">See ad services</a></article>
-<article class="card"><div class="icon">🎬</div><h3>Short-Form Clipping</h3><p>Send us your long videos. We turn them into ready-to-post vertical clips with hooks, word-by-word captions, punch-in zooms and music.</p><a class="more" href="clipping.html">See clipping</a></article>
+<article class="card"><div class="icon">🎬</div><h3>Short-Form Clipping</h3><p>Send us your long videos. We turn them into ready-to-post vertical clips with hooks, word-by-word captions, punch-in zooms and music.</p><a class="more" href="zoomer/clipping.html">See clipping (Zoomer Marketing)</a></article>
 <article class="card"><div class="icon">✍️</div><h3>Content &amp; Strategy</h3><p>Blogs, guides and email that answer what 55+ customers actually search for, so your brand shows up on Google and in AI answers.</p><a class="more" href="services.html">See content services</a></article>
 </div></div></section>
 
@@ -83,7 +83,7 @@ page("services.html", "Services | Boomer Marketing",
 '''<section class="hero" style="padding:64px 0"><div class="wrap" style="text-align:center"><div class="eyebrow">Services</div><h1>Marketing built for 55+ customers</h1><p class="lead" style="margin:0 auto">Pick what you need below and send us a note. We reply by email, usually within a day.</p></div></section>
 <section><div class="wrap"><div class="cards">
 <article class="card"><img src="assets/img/service-performance.svg" alt="" style="height:120px;margin-bottom:14px"><h3>55+ Ads</h3><p>Meta and YouTube campaigns for products older adults buy. We write the ads, make the creative, set small test budgets with stop rules, and report what's working in plain English.</p><a class="btn" href="#contact" data-service="55+ Ads">Inquire</a></article>
-<article class="card"><img src="assets/img/service-brand-growth.svg" alt="" style="height:120px;margin-bottom:14px"><h3>Short-Form Clipping</h3><p>Long videos turned into vertical clips for Shorts, Reels and TikTok: hook title, word-by-word captions, zooms and licensed music. Titles and post captions included.</p><a class="btn" href="clipping.html">How clipping works</a></article>
+<article class="card"><img src="assets/img/service-brand-growth.svg" alt="" style="height:120px;margin-bottom:14px"><h3>Short-Form Clipping</h3><p>Long videos turned into vertical clips for Shorts, Reels and TikTok: hook title, word-by-word captions, zooms and licensed music. Titles and post captions included.</p><a class="btn" href="zoomer/clipping.html">How clipping works</a></article>
 <article class="card"><img src="assets/img/service-strategy.svg" alt="" style="height:120px;margin-bottom:14px"><h3>Content &amp; Strategy</h3><p>Sourced blog posts, buying guides and emails written for 55+ readers, plus a simple plan for what to publish and when.</p><a class="btn" href="#contact" data-service="Content">Inquire</a></article>
 </div></div></section>
 <section id="contact" class="cream"><div class="wrap"><div class="section-head"><h2>Get in touch</h2><p class="lead">Tell us a little about your brand and what you want to try first.</p></div>
@@ -94,39 +94,6 @@ page("services.html", "Services | Boomer Marketing",
 <label class="field full">Website or channel<input type="text" name="website" placeholder="https://"></label>
 <label class="field full">What can we help with?<textarea name="message"></textarea></label>
 </div><button class="btn" type="submit" style="margin-top:18px">Send inquiry</button><p class="form-msg"></p></form></div></section>''', "Services")
-
-page("clipping.html", "Short-Form Clipping Service | Boomer Marketing",
- "We turn your long videos into ready-to-post vertical clips with hooks, word-by-word captions, zooms and music, including clips built for the fast-growing 55+ audience.",
-f'''<section class="hero"><div class="wrap hero-grid"><div>
-<div class="eyebrow">Short-form clipping</div>
-<h1>Your long videos, cut into clips people finish.</h1>
-<p class="lead">Send us a podcast, livestream or long video. We send back vertical clips for YouTube Shorts, Reels and TikTok, ready to post, with titles and captions written for you.</p>
-<div class="actions"><a class="btn" href="services.html#contact">Get clips made</a><a class="btn alt" href="{ART}">Why older viewers matter</a></div>
-</div><div class="photo"><img src="assets/img/insights-desk.jpg" alt="Consumer insight reports, market trends and a laptop on a desk" width="1024" height="1024"></div></div></section>
-
-<section><div class="wrap"><div class="section-head"><h2>How it works</h2></div>
-<ol class="steps">
-<li><b>Send your video</b>Share a link or file you own the rights to. Tell us your audience and goals.</li>
-<li><b>We find the moments</b>We read the full transcript and pick the strongest 30 to 60 second takes: a hook up front, one clear idea, a finished thought.</li>
-<li><b>We edit</b>Vertical framing, word-by-word captions, a hook title, punch-in zooms and licensed background music that drops under your voice.</li>
-<li><b>You post</b>You get the MP4s plus a title, caption and hashtags for each one.</li>
-</ol></div></section>
-
-<section class="cream"><div class="wrap split"><div>
-<h2>What you get</h2>
-<ul class="checks">
-<li>Ready-to-post 9:16 clips in MP4</li>
-<li>Bold, readable captions, sized for small screens and older eyes</li>
-<li>A hook title on every clip, so the first two seconds do their job</li>
-<li>Licensed music only, so your posts don't get muted or claimed</li>
-<li>Titles, captions and hashtags for each clip</li>
-</ul></div><div>
-<h2>The audience others skip</h2>
-<p class="lead">Most clips are edited for young viewers. But adults 50+ are now heavy video viewers: 8 in 10 stream video every week, according to AARP. We edit with them in mind too: clearer captions, calmer pacing and hooks that respect the viewer.</p>
-<p><a class="btn" href="{ART}">Read: boomers and short-form video</a></p>
-</div></div></section>
-
-<section class="band"><div class="wrap" style="text-align:center"><h2>Try it on one video</h2><p class="lead" style="margin:0 auto 24px">Tell us about your channel and we'll suggest a first batch.</p><a class="btn" href="services.html#contact">Start with one video</a></div></section>''', "Clipping")
 
 page("blog/index.html", "Insights | Boomer Marketing",
  "Sourced, practical notes on marketing to people 55 and older: ads, short-form video and content.",
@@ -188,7 +155,7 @@ art = f'''<section><article class="wrap article">
 
 <h2>What this means for you</h2>
 <p>If you sell something older adults buy, your ads should be made for them. If you're a creator, your long videos already have moments older viewers would watch and share. Clipping them with that viewer in mind is a cheap way to grow.</p>
-<p>That's what we do at Boomer Marketing. We build <a href="../services.html">ads</a> and <a href="../clipping.html">short-form clips</a> for the 55+ audience.</p>
+<p>That's what we do at Boomer Marketing. We build <a href="../services.html">ads</a> and <a href="../zoomer/clipping.html">short-form clips</a> for the 55+ audience.</p>
 <p><a class="btn" href="../services.html#contact">Talk to us about your audience</a></p>
 
 <h2>FAQ</h2>
