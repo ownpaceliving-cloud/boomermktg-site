@@ -1,12 +1,12 @@
 import os, sys
 ROOT = sys.argv[1]
 NAV = [("Home","index.html"),("Services","services.html"),("Clipping","clipping.html"),("Blog","blog/index.html"),("Clip Studio","clip-studio/"),("Zoomer","zoomer/index.html")]
-ZNAV = [("Zoomer Home","zoomer/index.html"),("Pricing","zoomer/index.html#pricing"),("Free Hook Roast","zoomer/index.html#roast"),("Blog","zoomer/blog/index.html"),("Boomer Marketing","index.html")]
+ZNAV = [("Zoomer Home","zoomer/index.html"),("Pricing","zoomer/index.html#pricing"),("Analytics & Legal","zoomer/index.html#rules"),("Blog","zoomer/blog/index.html"),("Boomer Marketing","index.html")]
 BRANDS = {
  "boomer": dict(nav=NAV, logo='Boomer <span>Marketing</span>', home="index.html", cta=("Get Started","services.html#contact"), cls="",
    foot='<strong>Boomer Marketing</strong><span>Marketing for the 55+ customer · <a href="{pre}blog/index.html">Insights</a> · <a href="{pre}zoomer/index.html">Zoomer Marketing (18-34)</a> · <a href="{pre}services.html#contact">Contact</a></span><span>© 2026 Boomer Marketing</span>'),
- "zoomer": dict(nav=ZNAV, logo='Zoomer <span>Marketing</span>', home="zoomer/index.html", cta=("Free Hook Roast","zoomer/index.html#roast"), cls=' class="zoomer"',
-   foot='<strong>Zoomer Marketing</strong><span>Short-form marketing for 18-34 · <a href="{pre}zoomer/blog/index.html">Blog</a> · A <a href="{pre}index.html">Boomer Marketing</a> studio</span><span>© 2026 Boomer Marketing</span>'),
+ "zoomer": dict(nav=ZNAV, logo='Zoomer <span>Marketing</span>', home="zoomer/index.html", cta=("Talk to us","zoomer/index.html#start"), cls=' class="zoomer"',
+   foot='<strong>Zoomer Marketing</strong><span>Marketing to 18-34, a Boomer Marketing service · <a href="{pre}zoomer/blog/index.html">Blog</a> · A <a href="{pre}index.html">Boomer Marketing</a> studio</span><span>© 2026 Boomer Marketing</span>'),
 }
 def page(path, title, desc, body, active, noindex=False, brand="boomer"):
     B = BRANDS[brand]

@@ -90,4 +90,3 @@ body.zoomer .hero h1{letter-spacing:-.01em}
 .tier .checks{flex:1}
 .tier.featured{border:3px solid var(--navy)}
 .tier .tag{position:absolute;top:-14px;left:22px;background:var(--coral);color:var(--navy);font-weight:800;font-size:13px;padding:4px 10px;border-radius:999px;text-transform:uppercase;letter-spacing:.05em}
-.signup.roast{flex-wrap:wrap;justify-content:center}

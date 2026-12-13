@@ -1,20 +1,21 @@
-# Zoomer Marketing: the 18-34 sister studio to Boomer Marketing. Run via tools/build.py (exec'd at the end).
+# Zoomer Marketing: Boomer Marketing's service line for 18 to 34 year olds. Run via tools/build.py (exec'd at the end).
 ZART = "zoomer/blog/young-adults-search-on-tiktok.html"
+ZLEGAL = "zoomer/blog/legal-checklist-marketing-to-gen-z.html"
 
-page("zoomer/index.html", "Zoomer Marketing | Short-form marketing for 18 to 34",
- "Clips, creator-style ads and hooks for brands that sell to Gen Z and young millennials. A Boomer Marketing studio.",
+page("zoomer/index.html", "Zoomer Marketing | Marketing to 18 to 34, by Boomer Marketing",
+ "Short-form video, ads, analytics and compliance for brands that sell to Gen Z and young millennials. A Boomer Marketing service.",
 f'''<section class="hero"><div class="wrap hero-grid"><div>
-<div class="eyebrow">Marketing for 18 to 34</div>
-<h1>You have about two seconds. Let's not waste them.</h1>
-<p class="lead">Zoomer Marketing makes short-form clips, creator-style ads and hooks for brands that sell to Gen Z and young millennials. Same rules as our 55+ studio: real footage, honest numbers, small tests before big spends.</p>
-<div class="actions"><a class="btn" href="#roast">Get a free Hook Roast</a><a class="btn alt" href="#pricing">See pricing</a></div>
+<div class="eyebrow">A Boomer Marketing service · 18 to 34</div>
+<h1>Reach younger buyers. Measure what works. Stay on the right side of the rules.</h1>
+<p class="lead">Zoomer Marketing is the part of Boomer Marketing that works with brands selling to Gen Z and young millennials. We make the short-form videos and ads, set up the tracking so you can see what's paying off, and build in the legal rules from day one.</p>
+<div class="actions"><a class="btn" href="#start">Talk to us</a><a class="btn alt" href="#pricing">See pricing</a></div>
 </div><div class="photo"><img src="../assets/img/strategy-desk.jpg" alt="Brand strategy books, a marketing report and a laptop on a desk" width="1024" height="1024"></div></div></section>
 
-<section><div class="wrap"><div class="section-head"><div class="eyebrow">What we do</div><h2>Built for the feed, not the boardroom</h2><p class="lead">Younger buyers search, compare and decide inside TikTok, Reels and Shorts. We make the stuff that works there.</p></div>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">What we do</div><h2>Three things, done properly</h2><p class="lead">Younger buyers find, compare and decide inside TikTok, Reels and Shorts. We work there, we measure it, and we keep it legal.</p></div>
 <div class="cards">
-<article class="card"><div class="icon">✂️</div><h3>Clips that get finished</h3><p>Your long videos, podcasts and streams cut into vertical clips with a hook in the first two seconds, word-by-word captions and licensed music.</p></article>
-<article class="card"><div class="icon">📱</div><h3>Creator-style ads</h3><p>Ads that look and sound like a real person talking, made from your own footage and product. No stock models, no fake reviews.</p></article>
-<article class="card"><div class="icon">🔎</div><h3>Search-ready posts</h3><p>Captions, on-screen text and titles written around what people actually type into TikTok and YouTube search, so your clips keep getting found.</p></article>
+<article class="card"><div class="icon">📱</div><h3>Short-form &amp; ads</h3><p>Clips cut from your long videos, and creator-style ads made from your own footage and product. Hooks in the first two seconds, captions written so the apps can match them to searches.</p></article>
+<article class="card"><div class="icon">📊</div><h3>Analytics</h3><p>We set up free tracking (Google Analytics, Meta and TikTok pixels, tagged links) so every sale can be traced to the post or ad that drove it. Then we tell you what to keep and what to cut, in plain English.</p></article>
+<article class="card"><div class="icon">⚖️</div><h3>Compliance built in</h3><p>Ad disclosures, no fake reviews or followers, kids' privacy rules and platform rules for teen audiences. We check every campaign against them before it goes out.</p><a class="more" href="blog/legal-checklist-marketing-to-gen-z.html">Read our checklist</a></article>
 </div></div></section>
 
 <section class="cream"><div class="wrap"><div class="section-head"><div class="eyebrow">Why it works</div><h2>Where younger buyers actually decide</h2></div>
@@ -27,28 +28,48 @@ f'''<section class="hero"><div class="wrap hero-grid"><div>
 <p style="text-align:center;margin-top:28px"><a class="btn" href="blog/young-adults-search-on-tiktok.html">Read the full breakdown</a></p>
 </div></section>
 
-<section id="pricing"><div class="wrap"><div class="section-head"><div class="eyebrow">Pricing</div><h2>Simple packages. No contracts.</h2><p class="lead">Pick one, send your footage, and we get to work. You keep everything we make. Ad spend, if any, is paid by you straight to the platform.</p></div>
+<section id="rules"><div class="wrap split"><div>
+<div class="eyebrow">Analytics</div><h2>Know which post made the sale</h2>
+<p class="lead">Views are nice. Sales pay the bills. We connect the two using free tools you own.</p>
+<ul class="checks">
+<li>Google Analytics 4 on your site, with sales tracked as conversions</li>
+<li>Meta and TikTok pixels, so ad platforms learn who actually buys</li>
+<li>Tagged links on every post and ad, so each sale has a source</li>
+<li>A monthly one-page report: what sold, what didn't, what we'll change</li>
+</ul></div><div>
+<div class="eyebrow">Compliance</div><h2>The rules we follow on every campaign</h2>
+<ul class="checks">
+<li>Paid or gifted posts say "ad" or "sponsored," out loud and on screen</li>
+<li>No fake reviews, AI-written reviews, or bought followers or views</li>
+<li>No targeting or data collection from kids under 13</li>
+<li>Teen (13 to 17) ads use only what the platforms allow: age and location</li>
+<li>Emails have a real address and a working unsubscribe</li>
+</ul>
+<p style="font-size:15px;color:var(--muted)">We're marketers, not lawyers. For anything high-stakes, we'll tell you to check with one.</p>
+</div></div></section>
+
+<section id="pricing" class="cream"><div class="wrap"><div class="section-head"><div class="eyebrow">Pricing</div><h2>Simple packages. No contracts.</h2><p class="lead">Every package includes tracking and a compliance check. You keep everything we make. Ad spend, if any, is paid by you straight to the platform.</p></div>
 <div class="cards tiers">
-<article class="card tier"><h3>Hook Test</h3><p class="price">$329</p><p class="per">10 clips · $32.90 a clip</p><ul class="checks"><li>10 vertical clips from one long video</li><li>Hook title and captions on each</li><li>Post captions and hashtags</li></ul><a class="btn" href="#start" data-service="Hook Test">Start here</a></article>
-<article class="card tier featured"><div class="tag">Best way to start</div><h3>Creator Month</h3><p class="price">$879<small>/mo</small></p><p class="per">30 clips · $29.30 a clip</p><ul class="checks"><li>30 clips from your videos each month</li><li>A posting plan for TikTok, Reels and Shorts</li><li>Monthly note on what worked, in plain English</li></ul><a class="btn" href="#start" data-service="Creator Month">Start here</a></article>
-<article class="card tier"><h3>Launch Sprint</h3><p class="price">$1,650</p><p class="per">Two-week ad test</p><ul class="checks"><li>6 creator-style ads from your footage</li><li>Small test budget with a stop rule</li><li>We keep the winners and cut the rest</li></ul><a class="btn" href="#start" data-service="Launch Sprint">Start here</a></article>
+<article class="card tier"><h3>Clip Pack</h3><p class="price">$329</p><p class="per">10 clips · $32.90 a clip</p><ul class="checks"><li>10 vertical clips from one long video</li><li>Hook title, captions and search-ready post text</li><li>Tagged links so you can see which clip sells</li></ul><a class="btn" href="#start" data-service="Clip Pack">Start here</a></article>
+<article class="card tier featured"><div class="tag">Best way to start</div><h3>Growth Month</h3><p class="price">$879<small>/mo</small></p><p class="per">30 clips · $29.30 a clip</p><ul class="checks"><li>30 clips a month for TikTok, Reels and Shorts</li><li>Analytics setup and a monthly plain-English report</li><li>Disclosure and compliance check on every post</li></ul><a class="btn" href="#start" data-service="Growth Month">Start here</a></article>
+<article class="card tier"><h3>Launch Sprint</h3><p class="price">$1,650</p><p class="per">Two-week ad test</p><ul class="checks"><li>6 creator-style ads from your footage</li><li>Pixels and conversion tracking set up first</li><li>Small test budget with a stop rule; we keep the winners</li></ul><a class="btn" href="#start" data-service="Launch Sprint">Start here</a></article>
 </div>
-<p style="text-align:center;margin-top:22px;color:var(--muted)">Get a free Hook Roast below and you'll also get 10% off your first package.</p>
+<p style="text-align:center;margin-top:22px;color:var(--muted)">Join our email list below and get 10% off your first package.</p>
 </div></section>
 
-<section id="roast" class="band"><div class="wrap" style="text-align:center">
-<div class="eyebrow">Free Hook Roast 🔥</div>
-<h2>Send us your account. We'll roast your hooks (nicely).</h2>
-<p class="lead" style="margin:0 auto">Drop your TikTok, Instagram or YouTube handle. We'll look at the first two seconds of your last three posts and email you three rewritten hooks you can use today, plus 10% off your first package.</p>
-<form class="signup roast" data-list="zoomer-roast"><input type="text" name="handle" placeholder="@yourhandle" aria-label="Your handle" required><input type="email" name="email" placeholder="Your email" aria-label="Email address" required><button class="btn" type="submit">Roast me</button></form><p class="form-msg"></p>
-<p style="font-size:14px;opacity:.75;margin-top:12px">One email with your roast, then occasional tips. Unsubscribe any time.</p>
+<section class="band"><div class="wrap" style="text-align:center">
+<div class="eyebrow">The 18 to 34 Rulebook</div>
+<h2>What changed this month in marketing to younger buyers</h2>
+<p class="lead" style="margin:0 auto">One short email a month: new platform rules, new FTC moves, and what's working in short-form. Sources linked, no fluff. Plus 10% off your first package.</p>
+<form class="signup" data-list="zoomer-newsletter"><input type="email" name="email" placeholder="Your email address" aria-label="Email address" required><button class="btn" type="submit">Send it to me</button></form><p class="form-msg"></p>
+<p style="font-size:14px;opacity:.75;margin-top:12px">Unsubscribe any time.</p>
 </div></section>
 
-<section id="start" class="cream"><div class="wrap"><div class="section-head"><h2>Start a package</h2><p class="lead">Tell us what you sell and who buys it. We reply by email, usually within a day.</p></div>
+<section id="start"><div class="wrap"><div class="section-head"><h2>Start a package</h2><p class="lead">Tell us what you sell and who buys it. We reply by email, usually within a day.</p></div>
 <form class="form-box" data-list="zoomer-inquiry"><div class="form-grid">
 <label class="field">Name<input type="text" name="name" required></label>
 <label class="field">Email<input type="email" name="email" required></label>
-<label class="field full">Package<select name="service"><option>Hook Test</option><option>Creator Month</option><option>Launch Sprint</option><option>Not sure yet</option></select></label>
+<label class="field full">Package<select name="service"><option>Clip Pack</option><option>Growth Month</option><option>Launch Sprint</option><option>Not sure yet</option></select></label>
 <label class="field full">Your account or website<input type="text" name="website" placeholder="@handle or https://"></label>
 <label class="field full">What are you selling, and to who?<textarea name="message"></textarea></label>
 </div><button class="btn" type="submit" style="margin-top:18px">Send</button><p class="form-msg"></p></form></div></section>''', "Zoomer Home", brand="zoomer")
@@ -57,6 +78,7 @@ page("zoomer/blog/index.html", "Blog | Zoomer Marketing",
  "Sourced, practical notes on marketing to Gen Z and young millennials: short-form video, search and creators.",
 '''<section class="hero" style="padding:64px 0"><div class="wrap" style="text-align:center"><div class="eyebrow">Blog</div><h1>Marketing to 18 to 34, with receipts</h1><p class="lead" style="margin:0 auto">Every number links to where it came from.</p></div></section>
 <section><div class="wrap">
+<a class="post-card" href="legal-checklist-marketing-to-gen-z.html" style="margin-bottom:28px"><img src="../../assets/img/strategy-desk.jpg" alt="" style="max-height:340px;width:100%;object-fit:cover"><div><div class="eyebrow">Compliance · Ads · Creators</div><h2 style="font-size:34px">Marketing to Gen Z? The legal checklist we use on every campaign</h2><p class="lead">Ad disclosures, fake reviews, kids' privacy, teen targeting and email rules, with links to the actual rules.</p><span class="more" style="font-weight:700">Read the checklist →</span></div></a>
 <a class="post-card" href="young-adults-search-on-tiktok.html"><img src="../../assets/img/insights-desk.jpg" alt="" style="max-height:340px;width:100%;object-fit:cover"><div><div class="eyebrow">Search · Short-form</div><h2 style="font-size:34px">Younger buyers search on TikTok now. Is your brand there when they do?</h2><p class="lead">Gen Z searches TikTok almost as often as Google, and most of them buy on a creator's word. Here's what to do about it.</p><span class="more" style="font-weight:700">Read the article →</span></div></a>
 </div></section>''', "Blog", brand="zoomer")
 
@@ -102,8 +124,8 @@ zart = f'''<section><article class="wrap article">
 </ul>
 
 <h2>How we can help</h2>
-<p>That's what we do at Zoomer Marketing. We turn your footage into clips and creator-style ads built for the feed and for in-app search. Not sure where to start? Get a <a href="../index.html#roast">free Hook Roast</a> and we'll rewrite three of your hooks for you.</p>
-<p><a class="btn" href="../index.html#roast">Get my free Hook Roast</a></p>
+<p>That's what we do at Zoomer Marketing. We turn your footage into clips and creator-style ads built for the feed and for in-app search. We also set up the tracking so you can see which clip made the sale, and we check every post against the <a href="legal-checklist-marketing-to-gen-z.html">ad rules for younger audiences</a>.</p>
+<p><a class="btn" href="../index.html#start">Talk to us about your brand</a></p>
 
 <h2>FAQ</h2>
 <dl class="faq">
@@ -119,3 +141,66 @@ zart = f'''<section><article class="wrap article">
 page(ZART, "Younger Buyers Search on TikTok Now | Zoomer Marketing",
  "Gen Z searches TikTok almost as often as Google, and most buy on a creator's word. What that means for your brand's clips and ads.", zart, "Blog", brand="zoomer")
 print("zoomer")
+
+LSRC = [
+ ("ftc-inf", "Disclosures 101 for Social Media Influencers", "Federal Trade Commission", "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers", "the disclosure should be in the video and not just in the description uploaded with the video"),
+ ("ftc-inf2", "Disclosures 101 for Social Media Influencers (material connection)", "Federal Trade Commission", "https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers", "A 'material connection' to the brand includes a personal, family, or employment relationship"),
+ ("ftc-rev", "Federal Trade Commission Announces Final Rule Banning Fake Reviews and Testimonials", "Federal Trade Commission, Aug. 2024", "https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials", "such as followers or views generated by a bot or hijacked account"),
+ ("coppa", "Children's Online Privacy Protection Rule (amended)", "Federal Register, Apr. 22, 2025", "https://www.federalregister.gov/documents/2025/04/22/2025-05904/childrens-online-privacy-protection-rule", "operators must obtain separate verifiable parental consent for disclosures to third parties"),
+ ("coppa-date", "Children's Online Privacy Protection Rule (dates)", "Federal Register, Apr. 22, 2025", "https://www.federalregister.gov/documents/2025/04/22/2025-05904/childrens-online-privacy-protection-rule", "regulated entities have until April 22, 2026 to comply"),
+ ("meta-teen", "Meta introduces new ad targeting limits for teens", "Search Engine Land, Jan. 2023", "https://searchengineland.com/meta-introduces-new-ad-targeting-limits-for-teens-391259", "will only draw on a user's age and location to determine relevance"),
+ ("canspam", "CAN-SPAM Act: A Compliance Guide for Business", "Federal Trade Commission", "https://www.ftc.gov/business-guidance/resources/CAN-SPAM-act-compliance-guide-business", "Each separate email in violation of the CAN-SPAM Act is subject to penalties of up to $53,088"),
+]
+LIDX = {k: i+1 for i,(k,*_) in enumerate(LSRC)}
+def lc(k): return f'<sup><a href="#src-{k}">[{LIDX[k]}]</a></sup>'
+lsrcs = "".join(f'<li id="src-{k}"><a href="{u}" rel="noopener">{t}</a>, {p}. Quote: “{q}” <em>Checked Dec 13, 2026.</em></li>' for k,t,p,u,q in LSRC)
+lart = f'''<section><article class="wrap article">
+<div class="eyebrow">Compliance · Ads · Creators</div>
+<h1>Marketing to Gen Z? The legal checklist we use on every campaign</h1>
+<p class="meta">By Zoomer Marketing · December 13, 2026 · 6 minute read</p>
+<div class="quick"><b>Quick answer:</b> Label every paid or gifted post as an ad, in the video itself{lc("ftc-inf")}. Never use fake reviews or bought followers{lc("ftc-rev")}. Don't collect data from or target kids under 13 without parental consent{lc("coppa")}. For teens 13 to 17, Meta ads can only use age and location{lc("meta-teen")}. And every marketing email needs a postal address and a working unsubscribe{lc("canspam")}.</div>
+<p><em>We're marketers, not lawyers. This is the checklist we work from, with links to the actual rules. For anything high-stakes, ask a lawyer.</em></p>
+
+<h2>1. Say "ad" when it's an ad</h2>
+<p>Younger buyers trust creators, which is exactly why the FTC cares about this. If a creator got paid, got free product, or has a personal, family or work tie to the brand, that's a "material connection," and it has to be disclosed{lc("ftc-inf2")}.</p>
+<p>In a video, the FTC says the disclosure belongs in the video itself, not only in the description{lc("ftc-inf")}. Saying it and showing it on screen is safest. Plain words like "ad" or "sponsored" work. Vague tags like "sp," "spon" or "collab" don't.</p>
+<p><b>Our rule:</b> every paid or gifted clip says "ad" or "sponsored" out loud and on screen, in the first few seconds.</p>
+
+<h2>2. No fake reviews, no fake followers</h2>
+<p>The FTC's 2024 rule bans fake reviews and testimonials, including AI-written ones. It also bans buying fake social proof, “such as followers or views generated by a bot or hijacked account”{lc("ftc-rev")}. The FTC can seek civil penalties from businesses that knowingly break it{lc("ftc-rev")}.</p>
+<p><b>Our rule:</b> we never write, buy or fake reviews, and we never buy followers, views or likes. Growth has to be real.</p>
+
+<h2>3. Kids under 13 are off limits</h2>
+<p>"Younger audience" should mean adults and older teens, not kids. The Children's Online Privacy Protection Rule covers sites and apps aimed at children under 13. The FTC updated it in 2025, and businesses had until April 22, 2026 to comply{lc("coppa-date")}. One big change: sharing a child's data with third parties, like ad networks, now needs its own separate parental consent{lc("coppa")}.</p>
+<p><b>Our rule:</b> we don't make campaigns aimed at children under 13, and we don't collect their data.</p>
+
+<h2>4. Teens: follow the platform's limits</h2>
+<p>Ads can reach teens 13 to 17, but the platforms limit how. Meta, for example, uses only a teen's age and location to decide which ads they see{lc("meta-teen")}. You can't target them by gender or interests there.</p>
+<p><b>Our rule:</b> for anything a teen might see, we use only the targeting the platform allows, and we keep the product and the message age-appropriate.</p>
+
+<h2>5. Email: the basics that cost real money</h2>
+<p>Under CAN-SPAM, marketing emails need your real postal address and a clear way to unsubscribe, and opt-outs have to be honored within 10 business days. Each email that breaks the law can cost up to $53,088{lc("canspam")}.</p>
+<p><b>Our rule:</b> every email we send for a client has a real address, an honest subject line and a one-click unsubscribe.</p>
+
+<h2>6. Measure it, honestly</h2>
+<p>Analytics isn't a legal rule, but it keeps you honest. When every post and ad has a tagged link and your site tracks sales, you can see what actually works instead of guessing. It also means any number you share, like "our best clip drove 40 sales," is a real one.</p>
+
+<h2>The checklist</h2>
+<ul class="checks">
+<li>Paid, gifted or connected posts say "ad" or "sponsored," out loud and on screen</li>
+<li>No fake, bought or AI-written reviews; no bought followers or views</li>
+<li>Nothing aimed at kids under 13; no data collected from them</li>
+<li>Teen ads use only the targeting the platform allows</li>
+<li>Emails have a postal address and a working unsubscribe</li>
+<li>Every post and ad has a tagged link, and sales are tracked</li>
+</ul>
+<p>Want a team that does all of this by default? That's <a href="../index.html">Zoomer Marketing</a>.</p>
+<p><a class="btn" href="../index.html#start">Talk to us</a></p>
+
+<h2>Sources</h2>
+<ol class="sources">{lsrcs}</ol>
+</article></section>
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":"Article","headline":"Marketing to Gen Z? The legal checklist we use on every campaign","datePublished":"2026-12-13","author":{{"@type":"Organization","name":"Zoomer Marketing"}},"publisher":{{"@type":"Organization","name":"Boomer Marketing"}}}}</script>'''
+page(ZLEGAL, "The Legal Checklist for Marketing to Gen Z | Zoomer Marketing",
+ "Ad disclosures, fake reviews, kids' privacy, teen ad targeting and email rules: the checklist we use on every campaign aimed at younger buyers.", lart, "Blog", brand="zoomer")
+print("legal")
