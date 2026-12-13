@@ -42,16 +42,19 @@ def ai_body(c):
 
 <h3>1. Print-on-demand gifts</h3>
 <p><b>Our example:</b> family photo blankets, mugs and ornaments on Own Pace Living. Customer uploads a photo, sees the real product, pays. Printful makes and ships it.</p>
+<p>See it live: <a href="https://ownpaceliving.com/photo-blanket.html">the family photo blanket</a>, <a href="https://ownpaceliving.com/photo-mug.html">photo mug</a> and <a href="https://ownpaceliving.com/photo-ornament.html">photo ornament</a>.</p>
 <p><b>What AI did:</b> wrote the product pages, the photo preview and the checkout code, and set prices using simple pricing psychology.<br><b>What you still do:</b> pick products people already want, and say yes to each order.<br><b>Cost to start:</b> $0. Printful and Stripe are free to join. They take their cut when something sells.<br><b>Our status:</b> live checkout, no orders yet.</p>
 {_shot("opl-blanket", "Family photo blanket product page with a your-photo-here preview", "Our photo blanket page. The customer sees their own photo on a real Printful preview before paying.")}
 
 <h3>2. Affiliate buying guides</h3>
 <p><b>Our example:</b> 11 buying guides, like gifts for aging parents and the best reacher grabbers. When a reader buys through a link, the store pays a small commission.</p>
+<p>Read a few: <a href="https://ownpaceliving.com/guides/gifts-for-aging-parents.html">gifts for aging parents</a>, <a href="https://ownpaceliving.com/guides/best-reacher-grabber-for-seniors.html">best reacher grabbers</a>, or <a href="https://ownpaceliving.com/guides/">all our guides</a>.</p>
 <p><b>What AI did:</b> researched, wrote and fact-checked each guide, with sources.<br><b>What you still do:</b> choose topics people search for, and keep it honest (we only recommend real products and say how we get paid).<br><b>Cost to start:</b> $0.<br><b>Our status:</b> guides are live. Amazon needs 3 sales in 180 days to keep an account open. We're at 0 of 3.</p>
 {_shot("opl-guide", "A buying guide titled Practical gifts for aging parents", "One of our guides. Every page says up front how we make money.")}
 
 <h3>3. A free tool that brings people in</h3>
 <p><b>Our examples:</b> a free "send a smile to the grandkids" photo card maker, and Clip Studio, a free tool that cuts long videos into short clips.</p>
+<p>Try them: <a href="https://ownpaceliving.com/send-a-smile.html">the photo card maker</a> and <a href="../clipping.html">our clipping service</a>.</p>
 <p><b>What AI did:</b> built both tools from a one-paragraph description.<br><b>What you still do:</b> pick a tool your future customers would actually use, then point them to what you sell.<br><b>Cost to start:</b> $0. Both run in the visitor's browser, so there's no server bill.</p>
 {_shot("opl-card", "Free photo card maker page", "Free tools get shared. Shared tools bring visitors you didn't pay for.")}
 

@@ -15,6 +15,11 @@ def build_article(path, title, seo_title, desc, eyebrow, date, minutes, srcs, bo
 <ol class="sources">{lis}</ol>
 </article></section>
 <script type="application/ld+json">{{"@context":"https://schema.org","@type":"Article","headline":"{title}","datePublished":"2026-12-13","author":{{"@type":"Organization","name":"Boomer Marketing"}},"publisher":{{"@type":"Organization","name":"Boomer Marketing"}}}}</script>'''
+    import re as _re, json as _json
+    faqs = _re.findall(r'<dt>(.*?)</dt><dd>(.*?)</dd>', body_fn(c), _re.S)
+    if faqs:
+        clean = lambda t: _re.sub(r'\s+', ' ', _re.sub(r'<sup>.*?</sup>|<[^>]+>', '', t)).strip()
+        html += '<script type="application/ld+json">' + _json.dumps({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":clean(q),"acceptedAnswer":{"@type":"Answer","text":clean(a)}} for q,a in faqs]}) + '</script>'
     page(path, seo_title, desc, html, "Blog")
     print("article", path)
 
