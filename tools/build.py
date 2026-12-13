@@ -1,10 +1,18 @@
 import os, sys
 ROOT = sys.argv[1]
-NAV = [("Home","index.html"),("Services","services.html"),("Clipping","clipping.html"),("Blog","blog/index.html"),("Clip Studio","clip-studio/")]
-def page(path, title, desc, body, active, noindex=False):
+NAV = [("Home","index.html"),("Services","services.html"),("Clipping","clipping.html"),("Blog","blog/index.html"),("Clip Studio","clip-studio/"),("Zoomer","zoomer/index.html")]
+ZNAV = [("Zoomer Home","zoomer/index.html"),("Pricing","zoomer/index.html#pricing"),("Free Hook Roast","zoomer/index.html#roast"),("Blog","zoomer/blog/index.html"),("Boomer Marketing","index.html")]
+BRANDS = {
+ "boomer": dict(nav=NAV, logo='Boomer <span>Marketing</span>', home="index.html", cta=("Get Started","services.html#contact"), cls="",
+   foot='<strong>Boomer Marketing</strong><span>Marketing for the 55+ customer · <a href="{pre}blog/index.html">Insights</a> · <a href="{pre}zoomer/index.html">Zoomer Marketing (18-34)</a> · <a href="{pre}services.html#contact">Contact</a></span><span>© 2026 Boomer Marketing</span>'),
+ "zoomer": dict(nav=ZNAV, logo='Zoomer <span>Marketing</span>', home="zoomer/index.html", cta=("Free Hook Roast","zoomer/index.html#roast"), cls=' class="zoomer"',
+   foot='<strong>Zoomer Marketing</strong><span>Short-form marketing for 18-34 · <a href="{pre}zoomer/blog/index.html">Blog</a> · A <a href="{pre}index.html">Boomer Marketing</a> studio</span><span>© 2026 Boomer Marketing</span>'),
+}
+def page(path, title, desc, body, active, noindex=False, brand="boomer"):
+    B = BRANDS[brand]
     depth = path.count("/")
     pre = "../" * depth
-    links = "".join(f'<a href="{pre}{h}"{" aria-current=\"page\"" if t==active else ""}>{t}</a>' for t,h in NAV)
+    links = "".join(f'<a href="{pre}{h}"{" aria-current=\"page\"" if t==active else ""}>{t}</a>' for t,h in B["nav"])
     html = f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -18,12 +26,12 @@ def page(path, title, desc, body, active, noindex=False):
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{pre}assets/site.css">
 </head>
-<body>
-<header><div class="wrap nav"><a class="logo" href="{pre}index.html">Boomer <span>Marketing</span></a><nav class="navlinks">{links}<a class="btn" href="{pre}services.html#contact">Get Started</a></nav></div></header>
+<body{B["cls"]}>
+<header><div class="wrap nav"><a class="logo" href="{pre}{B["home"]}">{B["logo"]}</a><nav class="navlinks">{links}<a class="btn" href="{pre}{B["cta"][1]}">{B["cta"][0]}</a></nav></div></header>
 <main>
 {body}
 </main>
-<footer><div class="wrap footer-row"><strong>Boomer Marketing</strong><span>Marketing for the 55+ customer · <a href="{pre}blog/index.html">Insights</a> · <a href="{pre}services.html#contact">Contact</a></span><span>© 2026 Boomer Marketing</span></div></footer>
+<footer><div class="wrap footer-row">{B["foot"].format(pre=pre)}</div></footer>
 <script src="{pre}assets/forms.js"></script>
 </body>
 </html>
@@ -195,3 +203,5 @@ art = f'''<section><article class="wrap article">
 page(ART, "Boomers Are Watching Short Videos Now | Boomer Marketing",
  "Adults over 50 stream video every week and hold trillions in spending power, yet most ads ignore them. What that means for your ads and clips.", art, "Blog")
 print("article")
+
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "zoomer.py")).read())
