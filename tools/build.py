@@ -169,6 +169,10 @@ art = f'''<section><article class="wrap article">
 <ol class="sources">{srcs}</ol>
 </article></section>
 <script type="application/ld+json">{{"@context":"https://schema.org","@type":"Article","headline":"Boomers are watching short videos now. Most brands haven't noticed.","datePublished":"2026-12-13","author":{{"@type":"Organization","name":"Boomer Marketing"}},"publisher":{{"@type":"Organization","name":"Boomer Marketing"}}}}</script>'''
+import re as _re, json as _json
+_faqs = _re.findall(r'<dt>(.*?)</dt><dd>(.*?)</dd>', art, _re.S)
+_clean = lambda t: _re.sub(r'\s+', ' ', _re.sub(r'<sup>.*?</sup>|<[^>]+>', '', t)).strip()
+art += '<script type="application/ld+json">' + _json.dumps({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":_clean(q),"acceptedAnswer":{"@type":"Answer","text":_clean(a)}} for q,a in _faqs]}) + '</script>'
 page(ART, "Boomers Are Watching Short Videos Now | Boomer Marketing",
  "Adults over 50 stream video every week and hold trillions in spending power, yet most ads ignore them. What that means for your ads and clips.", art, "Blog")
 print("article")
