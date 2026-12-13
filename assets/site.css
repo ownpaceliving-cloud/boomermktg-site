@@ -79,3 +79,15 @@ sup a{color:var(--coral);text-decoration:none;font-weight:700;font-size:13px}
 .post-card img{height:100%;object-fit:cover}
 .post-card div{padding:24px 24px 24px 0}
 @media(max-width:820px){.hero-grid,.split,.post-card{grid-template-columns:1fr}.post-card div{padding:0 22px 22px}.cards,.steps{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.signup{flex-direction:column}section{padding:60px 0}}
+/* Zoomer Marketing (18-34) theme: same layout, louder colors */
+body.zoomer{--navy:#1d1340;--navy2:#2a1c5c;--coral:#c6f432;--coral2:#e2ff8a;--cream:#f4f1fb;--line:#e2dcf2}
+body.zoomer footer{background:#120b2a}
+body.zoomer .hero h1{letter-spacing:-.01em}
+.tiers .tier{display:flex;flex-direction:column;position:relative}
+.tier .price{font-family:var(--serif);font-size:52px;line-height:1;margin:6px 0 4px;color:var(--navy)}
+.tier .price small{font-size:20px;color:var(--muted)}
+.tier .per{color:var(--muted);margin:0 0 10px;font-size:16px}
+.tier .checks{flex:1}
+.tier.featured{border:3px solid var(--navy)}
+.tier .tag{position:absolute;top:-14px;left:22px;background:var(--coral);color:var(--navy);font-weight:800;font-size:13px;padding:4px 10px;border-radius:999px;text-transform:uppercase;letter-spacing:.05em}
+.signup.roast{flex-wrap:wrap;justify-content:center}

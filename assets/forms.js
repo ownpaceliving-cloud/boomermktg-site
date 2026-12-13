@@ -9,7 +9,7 @@
     if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())) { email && email.focus(); if (msg) msg.textContent = "Please enter a valid email address."; return; }
     var fd = new FormData(form), extra = [];
     fd.forEach(function (v, k) { if (k !== "email" && v) extra.push(k + ": " + v); });
-    var body = new URLSearchParams({ email: email.value.trim(), list: "boomer-" + form.dataset.list, page: location.pathname, result: extra.join(" | ").slice(0, 2000) });
+    var body = new URLSearchParams({ email: email.value.trim(), list: (/^zoomer-/.test(form.dataset.list) ? "" : "boomer-") + form.dataset.list, page: location.pathname, result: extra.join(" | ").slice(0, 2000) });
     var btn = form.querySelector('button[type="submit"]'); btn.disabled = true; btn.textContent = "Sending…";
     try {
       await fetch(ENDPOINT, { method: "POST", mode: "no-cors", body: body });
