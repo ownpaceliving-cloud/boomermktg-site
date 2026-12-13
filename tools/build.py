@@ -132,6 +132,8 @@ page("blog/index.html", "Insights | Boomer Marketing",
  "Sourced, practical notes on marketing to people 55 and older: ads, short-form video and content.",
 f'''<section class="hero" style="padding:64px 0"><div class="wrap" style="text-align:center"><div class="eyebrow">Insights</div><h1>Marketing to 55+, without the guesswork</h1><p class="lead" style="margin:0 auto">Practical notes on reaching older customers. Every number links to where it came from.</p></div></section>
 <section><div class="wrap">
+<a class="post-card" href="where-55-plus-spend-their-money.html"><img src="../assets/img/strategy-desk.jpg" alt="" style="max-height:340px;width:100%;object-fit:cover"><div><div class="eyebrow">Spending · Data</div><h2 style="font-size:34px">Where people over 55 actually spend their money</h2><p class="lead">2025 government data on what 55-64 and 65+ households spend, and the categories most brands miss.</p><span class="more" style="font-weight:700">Read the article →</span></div></a>
+<a class="post-card" href="how-boomers-shop-for-gifts.html"><img src="../assets/img/insights-desk.jpg" alt="" style="max-height:340px;width:100%;object-fit:cover"><div><div class="eyebrow">Shopping habits · Gifts</div><h2 style="font-size:34px">How boomers shop for gifts, and what actually makes them buy</h2><p class="lead">Reviews beat influencers, but social ads still move them. A sourced playbook for 55+ gift buyers.</p><span class="more" style="font-weight:700">Read the article →</span></div></a>
 <a class="post-card" href="boomers-short-form-video.html"><img src="../assets/img/insights-desk.jpg" alt="" style="max-height:340px;width:100%;object-fit:cover"><div><div class="eyebrow">Short-form video · Ads</div><h2 style="font-size:34px">Boomers are watching short videos now. Most brands haven't noticed.</h2><p class="lead">Older adults stream video every week and hold most of the spending power. Here's what that means for your ads and your clips.</p><span class="more" style="font-weight:700">Read the article →</span></div></a>
 </div></section>''', "Blog")
 print("built")
@@ -204,4 +206,5 @@ page(ART, "Boomers Are Watching Short Videos Now | Boomer Marketing",
  "Adults over 50 stream video every week and hold trillions in spending power, yet most ads ignore them. What that means for your ads and clips.", art, "Blog")
 print("article")
 
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "articles.py")).read())
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "zoomer.py")).read())
