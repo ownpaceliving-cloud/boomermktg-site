@@ -90,3 +90,16 @@ body.zoomer .hero h1{letter-spacing:-.01em}
 .tier .checks{flex:1}
 .tier.featured{border:3px solid var(--navy)}
 .tier .tag{position:absolute;top:-14px;left:22px;background:var(--coral);color:var(--navy);font-weight:800;font-size:13px;padding:4px 10px;border-radius:999px;text-transform:uppercase;letter-spacing:.05em}
+/* make-money-with-AI build log page */
+.shot{margin:26px 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.shot img{display:block;width:100%;height:auto}
+.shot figcaption{font-size:15px;color:var(--muted);padding:10px 16px}
+.ai-stats{grid-template-columns:1fr 1fr}
+.ai-stats .stat b{font-size:40px}
+.article .ai-days{grid-template-columns:1fr;gap:14px}
+.article .ai-days li{font-size:18px}
+.buildlog{background:var(--navy);color:#fff;border-radius:16px;padding:26px 28px;margin:38px 0}
+.buildlog h3{color:#fff;font-size:28px;margin:6px 0 8px}
+.buildlog p{color:#d6dcea;font-size:18px;margin:0}
+.buildlog .form-msg{color:#fff;margin-top:8px}
+@media(max-width:820px){.ai-stats .stat b{font-size:30px}.ai-stats .stat{padding:16px}}
