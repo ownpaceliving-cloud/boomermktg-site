@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /clip-studio/
+
+Sitemap: https://boomermktg.com/sitemap.xml
